@@ -21,7 +21,7 @@
 
     <table width="300" border="1">
         <tr>
-            <th width="325">รหัสลูกค้าสมาชิก</th>
+            <th width="325">รหัสลงทะเบียน</th>
             <td width="240"><?php echo $result["registerID"]; ?></td>
         </tr>
         <tr>
